@@ -1,0 +1,204 @@
+{
+  "name": "ADR-S3-V1.0",
+  "owner_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "creator_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "created_at": "2026-12-27 10:22:15",
+  "updated_at": "2026-12-27 10:22:15",
+  "modifier_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "content": "AI Desktop Robot / ADR-S3-V1.0",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "87bbd7a26c406085",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "7d6e71e2cd79aa7d": {
+        "uuid": "7d6e71e2cd79aa7d",
+        "title": "ADR-S3",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "82fb09145beff254": {
+        "uuid": "82fb09145beff254",
+        "name": "AI Desktop Robot",
+        "board": "7d6e71e2cd79aa7d",
+        "source": "",
+        "version": "1798338838127",
+        "updateTime": 1798338838127
+      }
+    },
+    "sheets": {
+      "f6b12362909a8c0d": {
+        "uuid": "f6b12362909a8c0d",
+        "title": "01_System_Overview",
+        "schematic_uuid": "82fb09145beff254",
+        "zIndex": 1,
+        "source": "",
+        "version": "1798338826477",
+        "updateTime": 1798338826477
+      },
+      "5eb58f68110e0005": {
+        "uuid": "5eb58f68110e0005",
+        "title": "02_ESP32_S3_Core",
+        "schematic_uuid": "82fb09145beff254",
+        "zIndex": 2,
+        "source": "",
+        "version": "1798338830954",
+        "updateTime": 1798338830954
+      },
+      "1e1bbdd78814682e": {
+        "uuid": "1e1bbdd78814682e",
+        "title": "03_Flash_RF",
+        "schematic_uuid": "82fb09145beff254",
+        "zIndex": 3,
+        "source": "",
+        "version": "1798338831607",
+        "updateTime": 1798338831607
+      },
+      "bc6c2af30f74bc96": {
+        "uuid": "bc6c2af30f74bc96",
+        "title": "04_USB_Debug",
+        "schematic_uuid": "82fb09145beff254",
+        "zIndex": 4,
+        "source": "",
+        "version": "1798338832269",
+        "updateTime": 1798338832269
+      },
+      "7a4aa44459d655c6": {
+        "uuid": "7a4aa44459d655c6",
+        "title": "05_Battery_Charge",
+        "schematic_uuid": "82fb09145beff254",
+        "zIndex": 5,
+        "source": "",
+        "version": "1798338832924",
+        "updateTime": 1798338832924
+      },
+      "9d7d9bcba36897d8": {
+        "uuid": "9d7d9bcba36897d8",
+        "title": "06_Power_Supply",
+        "schematic_uuid": "82fb09145beff254",
+        "zIndex": 6,
+        "source": "",
+        "version": "1798338833595",
+        "updateTime": 1798338833595
+      },
+      "781d4779f6d64f7f": {
+        "uuid": "781d4779f6d64f7f",
+        "title": "07_Audio_Input",
+        "schematic_uuid": "82fb09145beff254",
+        "zIndex": 7,
+        "source": "",
+        "version": "1798338834248",
+        "updateTime": 1798338834248
+      },
+      "d101ef01c5d9ac16": {
+        "uuid": "d101ef01c5d9ac16",
+        "title": "08_Audio_Output",
+        "schematic_uuid": "82fb09145beff254",
+        "zIndex": 8,
+        "source": "",
+        "version": "1798338834882",
+        "updateTime": 1798338834882
+      },
+      "6a1d9f234a412ea6": {
+        "uuid": "6a1d9f234a412ea6",
+        "title": "09_LCD_Display",
+        "schematic_uuid": "82fb09145beff254",
+        "zIndex": 9,
+        "source": "",
+        "version": "1798338835528",
+        "updateTime": 1798338835528
+      },
+      "8980024d37f46ef7": {
+        "uuid": "8980024d37f46ef7",
+        "title": "10_Servo_Control",
+        "schematic_uuid": "82fb09145beff254",
+        "zIndex": 10,
+        "source": "",
+        "version": "1798338836180",
+        "updateTime": 1798338836180
+      },
+      "087545ea3823d718": {
+        "uuid": "087545ea3823d718",
+        "title": "11_Sensor",
+        "schematic_uuid": "82fb09145beff254",
+        "zIndex": 11,
+        "source": "",
+        "version": "1798338836839",
+        "updateTime": 1798338836839
+      },
+      "43db9b694863c8fd": {
+        "uuid": "43db9b694863c8fd",
+        "title": "12_Key_LED",
+        "schematic_uuid": "82fb09145beff254",
+        "zIndex": 12,
+        "source": "",
+        "version": "1798338837475",
+        "updateTime": 1798338837475
+      },
+      "df3430f56674cd7c": {
+        "uuid": "df3430f56674cd7c",
+        "title": "13_Expansion_Test",
+        "schematic_uuid": "82fb09145beff254",
+        "zIndex": 13,
+        "source": "",
+        "version": "1798338838127",
+        "updateTime": 1798338838127
+      }
+    },
+    "pcbs": {
+      "a9ffb4fd4085d0a6": {
+        "uuid": "a9ffb4fd4085d0a6",
+        "title": "PCB1",
+        "board": "7d6e71e2cd79aa7d",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1798378204399",
+        "updateTime": 1798378204399
+      }
+    },
+    "panels": {
+      "61b153388b994e14": {
+        "uuid": "61b153388b994e14",
+        "title": "Panel1",
+        "zIndex": null
+      }
+    },
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "0819f05c4eef4c71ace90d822a990e87"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "87bbd7a26c406085",
+    "settings": {
+      "UNIVERSAL": {
+        "dataType": "UNIVERSAL",
+        "data": {
+          "allowLibRename": true,
+          "defaultNetName": true,
+          "wireMultipleNet": true,
+          "netFlagCrossLayerConnection": true,
+          "netLabelCrossPageConnection": true,
+          "busGenerateNetClass": true,
+          "relevanceDisplayRow": "SINGLE",
+          "relevanceBelongSchPage": "NAME",
+          "relevanceLocation": "ZONE",
+          "multipartCrossLayer": true,
+          "nonElectronicAddIntoBom": false,
+          "nonElectronicUpdatePcb": false
+        }
+      }
+    }
+  }
+}

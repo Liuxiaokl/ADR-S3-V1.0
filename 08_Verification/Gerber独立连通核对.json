@@ -1,0 +1,26 @@
+[
+  {
+    "threshold": 96,
+    "pads": 681,
+    "vias": 506,
+    "platedDrills": 551,
+    "maxCenterDeviation_mm": 0.0014524806367068152,
+    "namedNets": 129,
+    "isolatedNC": 27,
+    "shorts": [],
+    "split": {},
+    "unresolved": []
+  },
+  {
+    "threshold": 160,
+    "pads": 681,
+    "vias": 506,
+    "platedDrills": 551,
+    "maxCenterDeviation_mm": 0.0014524806367068152,
+    "namedNets": 129,
+    "isolatedNC": 27,
+    "shorts": [],
+    "split": {},
+    "unresolved": []
+  }
+]

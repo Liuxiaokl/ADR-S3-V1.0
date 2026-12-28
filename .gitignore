@@ -1,0 +1,19 @@
+# Local editor state, locks and temporary copies
+*.lock
+*.dl
+*.tmp
+*.swp
+~$*
+*.bak
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Local environment and full delivery packages
+.env
+.env.*
+/*.bundle
+/*_Production.zip
+/*_Production.zip.sha256

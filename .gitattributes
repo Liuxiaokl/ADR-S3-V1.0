@@ -1,0 +1,8 @@
+# Preserve the exact delivered bytes, including CAM line endings and SHA-256 hashes.
+* -text
+*.epro2 binary
+*.pdf binary
+*.png binary
+*.xlsx binary
+*.zip binary
+*.step binary

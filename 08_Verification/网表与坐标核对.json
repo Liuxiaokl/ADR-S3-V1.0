@@ -1,0 +1,38 @@
+{
+  "schematic": {
+    "parts": 204,
+    "signals": 129,
+    "nc": 27,
+    "pins": 671,
+    "mismatches": []
+  },
+  "pcb": {
+    "parts": 204,
+    "signals": 129,
+    "nc": 27,
+    "pins": 671,
+    "mismatches": []
+  },
+  "pads": 681,
+  "errors": [],
+  "bom": 197,
+  "positions": 204,
+  "smt": 186,
+  "hand": 11,
+  "dnp": [
+    "C14",
+    "C19",
+    "C20",
+    "C21",
+    "C22",
+    "C47",
+    "C48"
+  ],
+  "manualReview": [
+    "J2",
+    "J7",
+    "MK1",
+    "MK2",
+    "U1"
+  ]
+}
